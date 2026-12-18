@@ -1,5 +1,5 @@
 {
-  "updated_at": "18 December 2026 12:40 UTC",
+  "updated_at": "18 December 2026 21:56 UTC",
   "jobs": [
     {
       "id": "manual:blackrock:12229",
@@ -36,23 +36,6 @@
       "source_type": "manual"
     },
     {
-      "id": "page:cfdf36c3d3790c",
-      "company": "Leonardo",
-      "title": "Industrial Placement Analytics Engineer",
-      "area": "Engineering",
-      "status": "Open",
-      "priority": 5,
-      "location": "UK",
-      "duration": "Placement year",
-      "deadline": "",
-      "deadline_iso": "",
-      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
-      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033595",
-      "note": "Automatically discovered on the employer's official careers page.",
-      "source_type": "page"
-    },
-    {
       "id": "page:efdb7f736334f8",
       "company": "Leonardo",
       "title": "Industrial Placement Antenna Engineering",
@@ -64,7 +47,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0032903",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -81,7 +64,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034267",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -98,7 +81,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034210",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -115,7 +98,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034212",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -132,7 +115,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034216",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -149,7 +132,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0032906",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -166,7 +149,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0032911",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -183,7 +166,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0032905",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -200,42 +183,8 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034283",
-      "note": "Automatically discovered on the employer's official careers page.",
-      "source_type": "page"
-    },
-    {
-      "id": "page:4c44f88a632413",
-      "company": "Leonardo",
-      "title": "Industrial Placement Software Engineer",
-      "area": "Engineering",
-      "status": "Open",
-      "priority": 5,
-      "location": "UK",
-      "duration": "Placement year",
-      "deadline": "",
-      "deadline_iso": "",
-      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
-      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033875",
-      "note": "Automatically discovered on the employer's official careers page.",
-      "source_type": "page"
-    },
-    {
-      "id": "page:b8f2d7773fc5f5",
-      "company": "Leonardo",
-      "title": "Industrial Placement Software Engineer",
-      "area": "Engineering",
-      "status": "Open",
-      "priority": 5,
-      "location": "UK",
-      "duration": "Placement year",
-      "deadline": "",
-      "deadline_iso": "",
-      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
-      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033508",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
     },
@@ -251,7 +200,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0032981",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -268,7 +217,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-29T22:43:16.934820+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034713",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -285,7 +234,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0033979",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -302,7 +251,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-29T22:43:16.934820+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034712",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -319,7 +268,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0033430",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -336,7 +285,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034205",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -353,7 +302,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-10-22T17:08:22.785853+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034207",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page"
@@ -387,7 +336,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-08-13T20:51:45.761062+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5162206007",
       "note": "Automatically discovered from the employer's public job feed.",
       "source_type": "greenhouse"
@@ -404,8 +353,25 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-11-24T22:23:44.754008+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8399112?gh_jid=8399112",
+      "note": "Automatically discovered from the employer's public job feed.",
+      "source_type": "greenhouse"
+    },
+    {
+      "id": "greenhouse:cloudflare:8462535",
+      "company": "Cloudflare",
+      "title": "People Operations Specialist",
+      "area": "Engineering + Finance",
+      "status": "Open",
+      "priority": 3,
+      "location": "In-Office",
+      "duration": "Placement year",
+      "deadline": "",
+      "deadline_iso": "",
+      "discovered_at": "2026-12-18T21:56:39.824004+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8462535?gh_jid=8462535",
       "note": "Automatically discovered from the employer's public job feed.",
       "source_type": "greenhouse"
     },
@@ -421,7 +387,7 @@
       "deadline": "",
       "deadline_iso": "",
       "discovered_at": "2026-11-24T22:23:44.754008+00:00",
-      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "last_seen_at": "2026-12-18T21:56:39.824004+00:00",
       "url": "https://jobs.lever.co/octoenergy/6352a944-8302-430e-987e-e61ea541eb87",
       "note": "Automatically discovered from the employer's public job feed.",
       "source_type": "lever"
@@ -442,7 +408,7 @@
       "url": "https://www.deshaw.com/careers/systems-administrator-industry-placement-year-london-5922",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page",
-      "closed_at": "2026-12-18T12:40:12.212891+00:00"
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "id": "manual:leonardo:2027",
@@ -461,6 +427,24 @@
       "source_type": "manual"
     },
     {
+      "id": "page:cfdf36c3d3790c",
+      "company": "Leonardo",
+      "title": "Industrial Placement Analytics Engineer",
+      "area": "Engineering",
+      "status": "Closed",
+      "priority": 5,
+      "location": "UK",
+      "duration": "Placement year",
+      "deadline": "",
+      "deadline_iso": "",
+      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
+      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033595",
+      "note": "Automatically discovered on the employer's official careers page.",
+      "source_type": "page",
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
+    },
+    {
       "id": "page:abf15f4c9aeb07",
       "company": "Leonardo",
       "title": "Industrial Placement Engineering",
@@ -476,7 +460,43 @@
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0034175",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page",
-      "closed_at": "2026-12-18T12:40:12.212891+00:00"
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
+    },
+    {
+      "id": "page:4c44f88a632413",
+      "company": "Leonardo",
+      "title": "Industrial Placement Software Engineer",
+      "area": "Engineering",
+      "status": "Closed",
+      "priority": 5,
+      "location": "UK",
+      "duration": "Placement year",
+      "deadline": "",
+      "deadline_iso": "",
+      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
+      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033875",
+      "note": "Automatically discovered on the employer's official careers page.",
+      "source_type": "page",
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
+    },
+    {
+      "id": "page:b8f2d7773fc5f5",
+      "company": "Leonardo",
+      "title": "Industrial Placement Software Engineer",
+      "area": "Engineering",
+      "status": "Closed",
+      "priority": 5,
+      "location": "UK",
+      "duration": "Placement year",
+      "deadline": "",
+      "deadline_iso": "",
+      "discovered_at": "2026-10-22T17:08:22.785853+00:00",
+      "last_seen_at": "2026-12-18T12:40:12.212891+00:00",
+      "url": "https://careers.uk.leonardo.com/gb/en/job/R0033508",
+      "note": "Automatically discovered on the employer's official careers page.",
+      "source_type": "page",
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "id": "page:1a73811a3b4700",
@@ -494,7 +514,7 @@
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0033876",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page",
-      "closed_at": "2026-12-18T12:40:12.212891+00:00"
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "id": "page:028163958111a3",
@@ -512,58 +532,58 @@
       "url": "https://careers.uk.leonardo.com/gb/en/job/R0033551",
       "note": "Automatically discovered on the employer's official careers page.",
       "source_type": "page",
-      "closed_at": "2026-12-18T12:40:12.212891+00:00"
+      "closed_at": "2026-12-18T21:56:39.824004+00:00"
     }
   ],
   "source_checks": [
     {
       "company": "Verkada",
       "ok": true,
-      "fetched": 360,
+      "fetched": 361,
       "matched": 1,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "Cloudflare",
       "ok": true,
-      "fetched": 557,
-      "matched": 1,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "fetched": 560,
+      "matched": 2,
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "Point72",
       "ok": true,
-      "fetched": 199,
+      "fetched": 200,
       "matched": 0,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "Octopus Energy",
       "ok": true,
-      "fetched": 164,
+      "fetched": 165,
       "matched": 1,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "D. E. Shaw",
       "ok": true,
       "fetched": "page",
       "matched": 0,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "Leonardo",
       "ok": true,
       "fetched": "page",
-      "matched": 21,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "matched": 18,
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     },
     {
       "company": "Airbus",
       "ok": true,
       "fetched": "page",
       "matched": 0,
-      "checked": "2026-12-18T12:40:12.212891+00:00"
+      "checked": "2026-12-18T21:56:39.824004+00:00"
     }
   ]
 }
